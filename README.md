@@ -146,7 +146,7 @@ Proyek ini dikembangkan oleh:
 
 Pengembangan CHIZORA bertujuan untuk mengeksplorasi pemanfaatan teknologi penginderaan jauh dan algoritma Machine Learning serta Reinforcement Learning dalam mendukung pemantauan dan prediksi persebaran lumpur Lapindo.
 
-Melalui platform ini, hasil penelitian diharapkan dapat disajikan dalam bentuk visualisasi geospasial yang interaktif, informatif, dan mudah dipahami.
+Melalui platform ini, hasil penelitian diharapkan dapat disajikan dalam bentuk visualisasi geospasial yang interaktif, informatif, serta mudah dipahami.
 
 ---
 
