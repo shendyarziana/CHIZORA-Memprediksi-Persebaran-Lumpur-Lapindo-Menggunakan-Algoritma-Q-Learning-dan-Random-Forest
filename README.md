@@ -20,21 +20,6 @@ Dalam proses analisis dan prediksi, CHIZORA menerapkan dua pendekatan algoritma,
 
 Hasil pengolahan data disajikan melalui antarmuka geospasial interaktif sehingga pengguna dapat mengamati hasil pemantauan dan prediksi persebaran lumpur secara lebih informatif.
 
-## Teknologi yang Digunakan
-
-| YANG DIGUNAKAN | Kegunaan |
-|---|---|
-| Python | Bahasa pemrograman utama |
-| Streamlit | Pengembangan aplikasi web interaktif |
-| Sentinel-1 | Data citra satelit radar (SAR) |
-| Sentinel-2 | Data citra satelit multispektral |
-| Random Forest | Algoritma prediksi Machine Learning |
-| Q-Learning | Algoritma Reinforcement Learning |
-| GeoPandas | Pengolahan data geospasial |
-| Rasterio | Pengolahan data raster |
-| NumPy & Pandas | Pengolahan dan analisis data |
-| GDAL, GEOS & PROJ | Dukungan pemrosesan data geospasial |
-
 ## Struktur Repositori
 
 ```text
